@@ -1,0 +1,50 @@
+{
+  "width": 768,
+  "height": 512,
+  "samples_per_axis": 4,
+  "max_layer_count": 3,
+  "layer_count_histogram": [
+    241267,
+    81677,
+    69533,
+    739
+  ],
+  "mean_accumulated_transmittance": [
+    0.7980196136701482,
+    0.9388436039586607,
+    0.8870047579647484
+  ],
+  "mean_single_layer_transmittance": [
+    0.8522938533034206,
+    0.9659994592433954,
+    0.8925907945787618
+  ],
+  "single_layer_difference": {
+    "mean_absolute": 0.029005377177166405,
+    "rmse": 0.0837188309751741,
+    "max_absolute": 0.4095586570092712,
+    "changed_pixels": 70272
+  },
+  "checks": [
+    {
+      "name": "beer_lambert_blue_green",
+      "pass": true,
+      "detail": "overlap T=(0.34164, 0.78741, 0.60471), expected=(0.34164, 0.78741, 0.60471), max channel error=0, layers=2"
+    },
+    {
+      "name": "layer_count_preserved",
+      "pass": true,
+      "detail": "max layer count=3, overlap stack=2, farthest-only/new cumulative difference=0.30627"
+    },
+    {
+      "name": "single_layer_error_detected",
+      "pass": true,
+      "detail": "max overlap channel difference=0.306273 (must be \u003e 0.001)"
+    },
+    {
+      "name": "thin_filament_survives_raster",
+      "pass": true,
+      "detail": "layer hits=3, optical effect=0.23805, covered pixels=1600, max pixel coverage=1.0000, area coverage=0.002322"
+    }
+  ]
+}
