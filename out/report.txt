@@ -1,0 +1,9 @@
+half-resolution upsampling report
+reference: 512x320, source: 256x160, scale: 2x
+
+bilinear        mean=0.016291  edge=0.066334  p95=0.119824  coverage-error=0.0000%
+depth-guided    mean=0.013171  edge=0.052649  p95=0.092842  coverage-error=0.0000%
+neighborhood    mean=0.013894  edge=0.055432  p95=0.089347  coverage-error=0.0000%
+
+Alpha is filtered as coverage. RGB is accumulated premultiplied and
+unpremultiplied once, so transparent texels cannot darken edges.
