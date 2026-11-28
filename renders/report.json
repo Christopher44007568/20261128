@@ -1,0 +1,70 @@
+[
+  {
+    "frame": 1,
+    "state": "UNLOADED",
+    "camera_moved": false,
+    "visible_chunks": 36,
+    "cache_hits": 0,
+    "cache_misses": 36,
+    "hit_rate": 0,
+    "session_hit_rate": 0,
+    "fallback_pixel_rate": 1,
+    "resident_by_lod": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "frame": 2,
+    "state": "PARTIAL",
+    "camera_moved": false,
+    "visible_chunks": 36,
+    "cache_hits": 14,
+    "cache_misses": 22,
+    "hit_rate": 0.3888888888888889,
+    "session_hit_rate": 0.19444444444444445,
+    "fallback_pixel_rate": 0.5752173611111111,
+    "resident_by_lod": [
+      14,
+      64,
+      8,
+      1
+    ]
+  },
+  {
+    "frame": 3,
+    "state": "COMPLETE",
+    "camera_moved": false,
+    "visible_chunks": 36,
+    "cache_hits": 36,
+    "cache_misses": 0,
+    "hit_rate": 1,
+    "session_hit_rate": 0.46296296296296297,
+    "fallback_pixel_rate": 0,
+    "resident_by_lod": [
+      36,
+      64,
+      8,
+      1
+    ]
+  },
+  {
+    "frame": 4,
+    "state": "MOVED",
+    "camera_moved": true,
+    "visible_chunks": 49,
+    "cache_hits": 36,
+    "cache_misses": 13,
+    "hit_rate": 0.7346938775510204,
+    "session_hit_rate": 0.5477707006369427,
+    "fallback_pixel_rate": 0.13459722222222223,
+    "resident_by_lod": [
+      36,
+      64,
+      8,
+      1
+    ]
+  }
+]
