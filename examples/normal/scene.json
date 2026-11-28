@@ -1,0 +1,34 @@
+{
+  "name": "normal",
+  "camera": "camera.json",
+  "searchDirs": ["../shared"],
+  "overrides": {
+    "materials/graphite.json": "overrides/graphite-live.json"
+  },
+  "objects": [
+    {
+      "id": "plinth",
+      "model": "models/plinth.json",
+      "material": "materials/graphite.json",
+      "position": [-1.45, 0.0, -0.25],
+      "rotation": [0.0, 12.0, 0.0],
+      "scale": [1.35, 0.45, 1.25]
+    },
+    {
+      "id": "core",
+      "model": "models/block.json",
+      "material": "materials/cyan.json",
+      "position": [0.0, 0.62, 0.0],
+      "rotation": [0.0, 28.0, 0.0],
+      "scale": [1.15, 1.15, 1.15]
+    },
+    {
+      "id": "beacon",
+      "model": "models/beacon.json",
+      "material": "materials/amber.json",
+      "position": [1.55, 0.0, 0.15],
+      "rotation": [0.0, -18.0, 0.0],
+      "scale": [0.88, 0.88, 0.88]
+    }
+  ]
+}

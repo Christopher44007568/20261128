@@ -1,0 +1,318 @@
+{
+  "packages": [
+    {
+      "name": "missing-material",
+      "manifest": "examples/missing-material/scene.json",
+      "width": 960,
+      "height": 540,
+      "camera": {
+        "position": [
+          4.8,
+          3.2,
+          6.8
+        ],
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 43
+      },
+      "resources": [
+        {
+          "kind": "camera",
+          "resolution": {
+            "reference": "camera.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/missing-material/camera.json",
+            "sourcePath": "camera.json",
+            "origin": "relative",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/camera.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/camera.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/decoys/camera.json"
+            ]
+          }
+        },
+        {
+          "kind": "model",
+          "owner": "beacon",
+          "resolution": {
+            "reference": "models/beacon.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/shared/models/beacon.json",
+            "sourcePath": "models/beacon.json",
+            "origin": "search",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/models/beacon.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/models/beacon.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/decoys/models/beacon.json"
+            ]
+          }
+        },
+        {
+          "kind": "material",
+          "owner": "beacon",
+          "resolution": {
+            "reference": "materials/glass.json",
+            "sourcePath": "materials/glass.json",
+            "origin": "missing",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/materials/glass.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/glass.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/decoys/materials/glass.json"
+            ]
+          },
+          "failure": {
+            "kind": "material",
+            "reference": "materials/glass.json",
+            "sourcePath": "materials/glass.json",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/materials/glass.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/glass.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-material/decoys/materials/glass.json"
+            ],
+            "reason": "material \"materials/glass.json\" was not found in 3 exact candidate path(s)"
+          }
+        }
+      ],
+      "failures": [
+        {
+          "kind": "material",
+          "reference": "materials/glass.json",
+          "sourcePath": "materials/glass.json",
+          "attempts": [
+            "/home/hj/userfeedback2/uid5-0027/examples/missing-material/materials/glass.json",
+            "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/glass.json",
+            "/home/hj/userfeedback2/uid5-0027/examples/missing-material/decoys/materials/glass.json"
+          ],
+          "reason": "material \"materials/glass.json\" was not found in 3 exact candidate path(s)"
+        }
+      ],
+      "renderFile": "/home/hj/userfeedback2/uid5-0027/renders/missing-material.png"
+    },
+    {
+      "name": "missing-model",
+      "manifest": "examples/missing-model/scene.json",
+      "width": 960,
+      "height": 540,
+      "camera": {
+        "position": [
+          4.6,
+          3.1,
+          6.6
+        ],
+        "target": [
+          0,
+          0.85,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 43
+      },
+      "resources": [
+        {
+          "kind": "camera",
+          "resolution": {
+            "reference": "camera.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/missing-model/camera.json",
+            "sourcePath": "camera.json",
+            "origin": "relative",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/camera.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/camera.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/decoys/camera.json"
+            ]
+          }
+        },
+        {
+          "kind": "model",
+          "owner": "robot",
+          "resolution": {
+            "reference": "models/robot.json",
+            "sourcePath": "models/robot.json",
+            "origin": "missing",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/models/robot.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/models/robot.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/decoys/models/robot.json"
+            ]
+          },
+          "failure": {
+            "kind": "model",
+            "reference": "models/robot.json",
+            "sourcePath": "models/robot.json",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/models/robot.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/models/robot.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/decoys/models/robot.json"
+            ],
+            "reason": "model \"models/robot.json\" was not found in 3 exact candidate path(s)"
+          }
+        },
+        {
+          "kind": "material",
+          "owner": "robot",
+          "resolution": {
+            "reference": "materials/cyan.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/cyan.json",
+            "sourcePath": "materials/cyan.json",
+            "origin": "search",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/materials/cyan.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/cyan.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/missing-model/decoys/materials/cyan.json"
+            ]
+          }
+        }
+      ],
+      "failures": [
+        {
+          "kind": "model",
+          "reference": "models/robot.json",
+          "sourcePath": "models/robot.json",
+          "attempts": [
+            "/home/hj/userfeedback2/uid5-0027/examples/missing-model/models/robot.json",
+            "/home/hj/userfeedback2/uid5-0027/examples/shared/models/robot.json",
+            "/home/hj/userfeedback2/uid5-0027/examples/missing-model/decoys/models/robot.json"
+          ],
+          "reason": "model \"models/robot.json\" was not found in 3 exact candidate path(s)"
+        }
+      ],
+      "renderFile": "/home/hj/userfeedback2/uid5-0027/renders/missing-model.png"
+    },
+    {
+      "name": "normal",
+      "manifest": "examples/normal/scene.json",
+      "width": 960,
+      "height": 540,
+      "camera": {
+        "position": [
+          5,
+          3.4,
+          7
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fov": 43
+      },
+      "resources": [
+        {
+          "kind": "camera",
+          "resolution": {
+            "reference": "camera.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/normal/camera.json",
+            "sourcePath": "camera.json",
+            "origin": "relative",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/camera.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/camera.json"
+            ]
+          }
+        },
+        {
+          "kind": "model",
+          "owner": "plinth",
+          "resolution": {
+            "reference": "models/plinth.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/normal/models/plinth.json",
+            "sourcePath": "models/plinth.json",
+            "origin": "relative",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/models/plinth.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/models/plinth.json"
+            ]
+          }
+        },
+        {
+          "kind": "material",
+          "owner": "plinth",
+          "resolution": {
+            "reference": "materials/graphite.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/normal/overrides/graphite-live.json",
+            "sourcePath": "materials/graphite.json",
+            "origin": "override",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/overrides/graphite-live.json"
+            ],
+            "override": "overrides/graphite-live.json",
+            "overridden": true
+          }
+        },
+        {
+          "kind": "model",
+          "owner": "core",
+          "resolution": {
+            "reference": "models/block.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/shared/models/block.json",
+            "sourcePath": "models/block.json",
+            "origin": "search",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/models/block.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/models/block.json"
+            ]
+          }
+        },
+        {
+          "kind": "material",
+          "owner": "core",
+          "resolution": {
+            "reference": "materials/cyan.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/cyan.json",
+            "sourcePath": "materials/cyan.json",
+            "origin": "search",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/materials/cyan.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/cyan.json"
+            ]
+          }
+        },
+        {
+          "kind": "model",
+          "owner": "beacon",
+          "resolution": {
+            "reference": "models/beacon.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/shared/models/beacon.json",
+            "sourcePath": "models/beacon.json",
+            "origin": "search",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/models/beacon.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/models/beacon.json"
+            ]
+          }
+        },
+        {
+          "kind": "material",
+          "owner": "beacon",
+          "resolution": {
+            "reference": "materials/amber.json",
+            "path": "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/amber.json",
+            "sourcePath": "materials/amber.json",
+            "origin": "search",
+            "attempts": [
+              "/home/hj/userfeedback2/uid5-0027/examples/normal/materials/amber.json",
+              "/home/hj/userfeedback2/uid5-0027/examples/shared/materials/amber.json"
+            ]
+          }
+        }
+      ],
+      "failures": [],
+      "renderFile": "/home/hj/userfeedback2/uid5-0027/renders/normal.png"
+    }
+  ]
+}

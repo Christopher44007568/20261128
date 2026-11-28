@@ -1,0 +1,15 @@
+{
+  "name": "missing-material",
+  "camera": "camera.json",
+  "searchDirs": ["../shared", "decoys"],
+  "objects": [
+    {
+      "id": "beacon",
+      "model": "models/beacon.json",
+      "material": "materials/glass.json",
+      "position": [0.0, 0.0, 0.0],
+      "rotation": [0.0, 18.0, 0.0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  ]
+}
