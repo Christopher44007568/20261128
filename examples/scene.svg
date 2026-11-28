@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="320" height="240"
+     viewBox="0 0 160 120"
+     preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0d0"/>
+      <stop offset="52%" stop-color="#ffdcbf"/>
+      <stop offset="100%" stop-color="#fbc9c1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%" fx="35%" fy="32%">
+      <stop offset="0%" stop-color="#d7d7dc"/>
+      <stop offset="100%" stop-color="#b8b8c2"/>
+    </radialGradient>
+    <clipPath id="corner-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M8 84 H34 L48 98 H8 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="43" height="23" rx="6"
+        fill="url(#warm)" stroke="#8d7b72" stroke-width="0.7"
+        stroke-linejoin="round"/>
+
+  <circle cx="70" cy="18" r="15"
+          fill="url(#glow)" stroke="#69b6b2" stroke-width="0.7"
+          stroke-dasharray="1.4 1.2"/>
+
+  <line x1="55" y1="25" x2="82" y2="11"
+        fill="none" stroke="#b9deeb" stroke-width="0.8"
+        stroke-dasharray="2 1.5" stroke-linecap="round"/>
+
+  <rect x="6" y="30" width="60" height="60" fill="#fff3d9"/>
+
+  <circle cx="40" cy="60" r="22" fill="#fccec2"/>
+
+  <path d="M10 60 L10 90 C10 98 27 99 38 91 C33 88 14 86 14 78 L14 60 Z"
+        fill="#e7e9d3" stroke="#9aa6a2" stroke-width="0.6"
+        stroke-dasharray="1 1.1" stroke-linejoin="round"/>
+
+  <rect x="66" y="84" width="60" height="24"
+        fill="none" stroke="#dad2e4" stroke-width="1.8"/>
+
+  <polygon points="10,86 46,86 46,96 10,96"
+           fill="#dff1f8" stroke="#b7d9e5" stroke-width="0.5"
+           clip-path="url(#corner-clip)"/>
+
+  <polyline points="117,58 130,70 140,57 150,66"
+            fill="none" stroke="#b9deeb" stroke-width="1.1"
+            stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="84" y="112" font-family="sans-serif" font-size="10"
+        fill="#6f7d7d">vector text</text>
+</svg>
