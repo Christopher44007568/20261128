@@ -1,0 +1,126 @@
+{
+  "packageName": "missing-texture-package",
+  "status": "fail",
+  "assets": [
+    {
+      "id": "tex-brick",
+      "kind": "texture",
+      "color": [
+        180,
+        90,
+        60
+      ],
+      "source": "textures/tex-brick.png"
+    },
+    {
+      "id": "mat-brick",
+      "kind": "material",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "textureId": "tex-brick"
+    },
+    {
+      "id": "mat-metal",
+      "kind": "material",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "textureId": "tex-missing"
+    },
+    {
+      "id": "mat-plain",
+      "kind": "material",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "mesh-wall",
+      "kind": "mesh",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "materialId": "mat-brick"
+    },
+    {
+      "id": "mesh-gear",
+      "kind": "mesh",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "materialId": "mat-metal"
+    },
+    {
+      "id": "mesh-plain",
+      "kind": "mesh",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "materialId": "mat-plain"
+    },
+    {
+      "id": "scene-main",
+      "kind": "scene",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "nodes": [
+        {
+          "name": "root",
+          "meshId": "mesh-wall"
+        },
+        {
+          "name": "gear",
+          "meshId": "mesh-gear",
+          "parentId": "root"
+        },
+        {
+          "name": "plain",
+          "meshId": "mesh-plain",
+          "parentId": "root"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "assets.json",
+      "size": 1304,
+      "sha256": "489c3f09da91358778738dc23194565bca72068f0e296285a4bdf0108181f4f1"
+    },
+    {
+      "path": "preview.png",
+      "size": 3430,
+      "sha256": "0a8b8806e1be84a2ad3f202332253bc3b24df7f9625d4dec27dedbe03ce90734"
+    },
+    {
+      "path": "preview.json",
+      "size": 2864,
+      "sha256": "68b6738b2acd7c63f3b43ff264f46c9c77a7bd209a5c5b721abeb206d9e3be95"
+    },
+    {
+      "path": "textures/tex-brick.png",
+      "size": 141,
+      "sha256": "706512a59a364cab2dbf96561aa6aec263447d9e3821504518bada542bddb217"
+    }
+  ],
+  "diagnostics": [
+    "material \"mat-metal\" references missing texture \"tex-missing\"",
+    "material \"mat-plain\" references no texture"
+  ]
+}

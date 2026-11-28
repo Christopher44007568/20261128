@@ -1,0 +1,96 @@
+[
+  {
+    "id": "tex-brick",
+    "kind": "texture",
+    "color": [
+      180,
+      90,
+      60
+    ],
+    "source": "textures/tex-brick.png"
+  },
+  {
+    "id": "mat-brick",
+    "kind": "material",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "textureId": "tex-brick"
+  },
+  {
+    "id": "mat-metal",
+    "kind": "material",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "textureId": "tex-missing"
+  },
+  {
+    "id": "mat-plain",
+    "kind": "material",
+    "color": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "mesh-wall",
+    "kind": "mesh",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "materialId": "mat-brick"
+  },
+  {
+    "id": "mesh-gear",
+    "kind": "mesh",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "materialId": "mat-metal"
+  },
+  {
+    "id": "mesh-plain",
+    "kind": "mesh",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "materialId": "mat-plain"
+  },
+  {
+    "id": "scene-main",
+    "kind": "scene",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "nodes": [
+      {
+        "name": "root",
+        "meshId": "mesh-wall"
+      },
+      {
+        "name": "gear",
+        "meshId": "mesh-gear",
+        "parentId": "root"
+      },
+      {
+        "name": "plain",
+        "meshId": "mesh-plain",
+        "parentId": "root"
+      }
+    ]
+  }
+]

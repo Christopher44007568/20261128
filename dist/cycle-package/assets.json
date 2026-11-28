@@ -1,0 +1,53 @@
+[
+  {
+    "id": "tex-a",
+    "kind": "texture",
+    "color": [
+      70,
+      140,
+      200
+    ],
+    "source": "textures/tex-a.png"
+  },
+  {
+    "id": "mat-a",
+    "kind": "material",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "textureId": "tex-a"
+  },
+  {
+    "id": "mesh-ok",
+    "kind": "mesh",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "materialId": "mat-a"
+  },
+  {
+    "id": "scene-loop",
+    "kind": "scene",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "nodes": [
+      {
+        "name": "alpha",
+        "meshId": "mesh-ok",
+        "parentId": "beta"
+      },
+      {
+        "name": "beta",
+        "meshId": "mesh-ok",
+        "parentId": "alpha"
+      }
+    ]
+  }
+]

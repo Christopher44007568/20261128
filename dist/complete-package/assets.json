@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tex-brick",
+    "kind": "texture",
+    "color": [
+      180,
+      90,
+      60
+    ],
+    "source": "textures/tex-brick.png"
+  },
+  {
+    "id": "tex-metal",
+    "kind": "texture",
+    "color": [
+      120,
+      130,
+      140
+    ],
+    "source": "textures/tex-metal.png"
+  },
+  {
+    "id": "mat-brick",
+    "kind": "material",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "textureId": "tex-brick"
+  },
+  {
+    "id": "mat-metal",
+    "kind": "material",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "textureId": "tex-metal"
+  },
+  {
+    "id": "mesh-wall",
+    "kind": "mesh",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "materialId": "mat-brick"
+  },
+  {
+    "id": "mesh-gear",
+    "kind": "mesh",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "materialId": "mat-metal"
+  },
+  {
+    "id": "scene-main",
+    "kind": "scene",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "nodes": [
+      {
+        "name": "root",
+        "meshId": "mesh-wall"
+      },
+      {
+        "name": "gear",
+        "meshId": "mesh-gear",
+        "parentId": "root"
+      }
+    ]
+  }
+]

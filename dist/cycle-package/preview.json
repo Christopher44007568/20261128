@@ -1,0 +1,92 @@
+{
+  "width": 344,
+  "height": 284,
+  "cells": [
+    {
+      "index": 0,
+      "x": 16,
+      "y": 16,
+      "size": 96,
+      "node": {
+        "id": "tex-a",
+        "kind": "texture",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 1,
+      "x": 124,
+      "y": 16,
+      "size": 96,
+      "node": {
+        "id": "mat-a",
+        "kind": "material",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 2,
+      "x": 232,
+      "y": 16,
+      "size": 96,
+      "node": {
+        "id": "mesh-ok",
+        "kind": "mesh",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 3,
+      "x": 16,
+      "y": 124,
+      "size": 96,
+      "node": {
+        "id": "scene-loop",
+        "kind": "scene",
+        "badge": "CYCLIC_DEPENDENCY",
+        "diagnostic": {
+          "code": "CYCLIC_DEPENDENCY",
+          "severity": "error",
+          "assetId": "scene-loop",
+          "message": "scene \"scene-loop\" parent cycle: [alpha beta alpha]",
+          "cycle": [
+            "alpha",
+            "beta",
+            "alpha"
+          ]
+        }
+      },
+      "colorHex": "#783cc8"
+    }
+  ],
+  "legend": [
+    {
+      "badge": "OK",
+      "colorHex": "#2ea043",
+      "meaning": "healthy asset"
+    },
+    {
+      "badge": "MISSING_TEXTURE",
+      "colorHex": "#d81bc4",
+      "meaning": "material references a missing texture"
+    },
+    {
+      "badge": "MISSING_REFERENCE",
+      "colorHex": "#e68c1e",
+      "meaning": "asset references a missing mesh/material/scene"
+    },
+    {
+      "badge": "DUPLICATE_ID",
+      "colorHex": "#dc2828",
+      "meaning": "multiple assets share this id"
+    },
+    {
+      "badge": "CYCLIC_DEPENDENCY",
+      "colorHex": "#783cc8",
+      "meaning": "asset participates in a cyclic dependency"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "packageName": "cycle-package",
+  "status": "fail",
+  "assets": [
+    {
+      "id": "tex-a",
+      "kind": "texture",
+      "color": [
+        70,
+        140,
+        200
+      ],
+      "source": "textures/tex-a.png"
+    },
+    {
+      "id": "mat-a",
+      "kind": "material",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "textureId": "tex-a"
+    },
+    {
+      "id": "mesh-ok",
+      "kind": "mesh",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "materialId": "mat-a"
+    },
+    {
+      "id": "scene-loop",
+      "kind": "scene",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "nodes": [
+        {
+          "name": "alpha",
+          "meshId": "mesh-ok",
+          "parentId": "beta"
+        },
+        {
+          "name": "beta",
+          "meshId": "mesh-ok",
+          "parentId": "alpha"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "assets.json",
+      "size": 709,
+      "sha256": "ed5c82895c2fde2172471d7e1ec5ad129e287ed4a1b33c6be7b3b3e31efec383"
+    },
+    {
+      "path": "preview.png",
+      "size": 2449,
+      "sha256": "1bec7ac9f723a1d98d535f6991ab7b306c0e10266d47c579b5b36963e5186809"
+    },
+    {
+      "path": "preview.json",
+      "size": 1854,
+      "sha256": "3fc13bee3bbfcdbdab3f6b3dc51ab47f4715f0c4d3dad8a4d823715af966179c"
+    },
+    {
+      "path": "textures/tex-a.png",
+      "size": 141,
+      "sha256": "e25148206f61dbc0b4117f31774d6b8d9073feed5fdd80061d76baec790d30c9"
+    }
+  ],
+  "diagnostics": [
+    "scene \"scene-loop\" parent cycle: [alpha beta alpha]"
+  ]
+}

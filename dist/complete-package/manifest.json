@@ -1,0 +1,114 @@
+{
+  "packageName": "complete-package",
+  "status": "pass",
+  "assets": [
+    {
+      "id": "tex-brick",
+      "kind": "texture",
+      "color": [
+        180,
+        90,
+        60
+      ],
+      "source": "textures/tex-brick.png"
+    },
+    {
+      "id": "tex-metal",
+      "kind": "texture",
+      "color": [
+        120,
+        130,
+        140
+      ],
+      "source": "textures/tex-metal.png"
+    },
+    {
+      "id": "mat-brick",
+      "kind": "material",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "textureId": "tex-brick"
+    },
+    {
+      "id": "mat-metal",
+      "kind": "material",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "textureId": "tex-metal"
+    },
+    {
+      "id": "mesh-wall",
+      "kind": "mesh",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "materialId": "mat-brick"
+    },
+    {
+      "id": "mesh-gear",
+      "kind": "mesh",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "materialId": "mat-metal"
+    },
+    {
+      "id": "scene-main",
+      "kind": "scene",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "nodes": [
+        {
+          "name": "root",
+          "meshId": "mesh-wall"
+        },
+        {
+          "name": "gear",
+          "meshId": "mesh-gear",
+          "parentId": "root"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "assets.json",
+      "size": 1115,
+      "sha256": "5e3831736ff192a73941c87cc1eaef15fd45b527dab769432c98c96f4d62b8ef"
+    },
+    {
+      "path": "preview.png",
+      "size": 2837,
+      "sha256": "c907204dc9e5f82af5a8575625549cb54c75213f5063ed58e34ab24ecf4b7df0"
+    },
+    {
+      "path": "preview.json",
+      "size": 2164,
+      "sha256": "0da4112a3c033c6e50b45ded8be745c28fa099a79b667dd964399d0ae8ea6194"
+    },
+    {
+      "path": "textures/tex-brick.png",
+      "size": 141,
+      "sha256": "706512a59a364cab2dbf96561aa6aec263447d9e3821504518bada542bddb217"
+    },
+    {
+      "path": "textures/tex-metal.png",
+      "size": 141,
+      "sha256": "98e5ed3010e17445176abed0392f9547f0dc3975cbe0c79704d8e6f609708fdf"
+    }
+  ],
+  "diagnostics": null
+}

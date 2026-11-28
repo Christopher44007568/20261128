@@ -1,0 +1,142 @@
+{
+  "width": 344,
+  "height": 392,
+  "cells": [
+    {
+      "index": 0,
+      "x": 16,
+      "y": 16,
+      "size": 96,
+      "node": {
+        "id": "tex-brick",
+        "kind": "texture",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 1,
+      "x": 124,
+      "y": 16,
+      "size": 96,
+      "node": {
+        "id": "mat-brick",
+        "kind": "material",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 2,
+      "x": 232,
+      "y": 16,
+      "size": 96,
+      "node": {
+        "id": "mat-metal",
+        "kind": "material",
+        "badge": "MISSING_TEXTURE",
+        "diagnostic": {
+          "code": "MISSING_TEXTURE",
+          "severity": "error",
+          "assetId": "mat-metal",
+          "refId": "tex-missing",
+          "message": "material \"mat-metal\" references missing texture \"tex-missing\""
+        }
+      },
+      "colorHex": "#d81bc4"
+    },
+    {
+      "index": 3,
+      "x": 16,
+      "y": 124,
+      "size": 96,
+      "node": {
+        "id": "mat-plain",
+        "kind": "material",
+        "badge": "MISSING_TEXTURE",
+        "diagnostic": {
+          "code": "MISSING_TEXTURE",
+          "severity": "error",
+          "assetId": "mat-plain",
+          "message": "material \"mat-plain\" references no texture"
+        }
+      },
+      "colorHex": "#d81bc4"
+    },
+    {
+      "index": 4,
+      "x": 124,
+      "y": 124,
+      "size": 96,
+      "node": {
+        "id": "mesh-wall",
+        "kind": "mesh",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 5,
+      "x": 232,
+      "y": 124,
+      "size": 96,
+      "node": {
+        "id": "mesh-gear",
+        "kind": "mesh",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 6,
+      "x": 16,
+      "y": 232,
+      "size": 96,
+      "node": {
+        "id": "mesh-plain",
+        "kind": "mesh",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    },
+    {
+      "index": 7,
+      "x": 124,
+      "y": 232,
+      "size": 96,
+      "node": {
+        "id": "scene-main",
+        "kind": "scene",
+        "badge": "OK"
+      },
+      "colorHex": "#2ea043"
+    }
+  ],
+  "legend": [
+    {
+      "badge": "OK",
+      "colorHex": "#2ea043",
+      "meaning": "healthy asset"
+    },
+    {
+      "badge": "MISSING_TEXTURE",
+      "colorHex": "#d81bc4",
+      "meaning": "material references a missing texture"
+    },
+    {
+      "badge": "MISSING_REFERENCE",
+      "colorHex": "#e68c1e",
+      "meaning": "asset references a missing mesh/material/scene"
+    },
+    {
+      "badge": "DUPLICATE_ID",
+      "colorHex": "#dc2828",
+      "meaning": "multiple assets share this id"
+    },
+    {
+      "badge": "CYCLIC_DEPENDENCY",
+      "colorHex": "#783cc8",
+      "meaning": "asset participates in a cyclic dependency"
+    }
+  ]
+}
